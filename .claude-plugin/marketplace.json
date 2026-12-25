@@ -1,0 +1,14 @@
+{
+  "name": "balkars-skills",
+  "owner": { "name": "balkars" },
+  "metadata": { "description": "Skills for AI coding tools", "version": "1.0.0" },
+  "plugins": [
+    {
+      "name": "topdown",
+      "description": "Draws any codebase top-down in 3D, from the whole system to the code of one function, and how it is deployed: services, copies, CPUs, load balancers and what connects to what.",
+      "source": "./",
+      "strict": false,
+      "skills": ["./skills/topdown"]
+    }
+  ]
+}
